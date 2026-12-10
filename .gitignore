@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Django / local runtime
+*.sqlite3
+/db.sqlite3
+/media/
+/staticfiles/
+
+# Secrets and local configuration
+.env
+
+# Blockchain build and local deployment artifacts
+compiled_code.json
+contract_address.txt
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
